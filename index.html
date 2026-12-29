@@ -751,7 +751,7 @@ function layoutPhotos(){
 }
 function nextPhoto(dir){
   const cards = [...document.querySelectorAll(".poly")];
-  if (pi >= CONFIG.photos.length - 1){ go("s-countdown"); return; }
+  if (pi >= CONFIG.photos.length - 1){ go("s-meter"); return; }
   cards[pi].classList.add(dir < 0 ? "gone" : "gone-r");
   pi++; layoutPhotos();
 }
